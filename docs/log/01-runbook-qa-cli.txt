@@ -1,0 +1,5 @@
+10th Dec 2026:
+- Created a project structure in visual studio code
+- Started with Read.Me file and updated the project requirment and tools required.
+
+
